@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta 
+    name="description" 
+    content="Portfolio Hernita Rahmawati, Web Developer yang menampilkan profil, keahlian, proyek, dan kontak.">
+  <title>Hernita Rahmawati | Web Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="container nav-content">
+      <h2 class="logo">Portfolio</h2>
+      <button 
+        class="menu-toggle"
+        onclick="toggleMenu()"
+        aria-label="Toggle Navigation Menu">
+        ☰
+      </button>
+
+      <ul id="menu" class="nav-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="hero" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="small-text">Hi, I'm</p>
+        <h1>Hernita Rahmawati</h1>
+        <h3>Web Developer</h3>
+        <p> Saya membangun website yang rapi, fungsional, dan mudah digunakan
+          dengan fokus pada pengembangan frontend dan backend dasar.
+        </p>
+        <a href="#projects" class="btn">
+          Lihat Proyek </a>
+      </div>
+      <div class="hero-image">
+        <img 
+          src="assets/profile.png"
+          alt="Foto Profil Hernita Rahmawati">
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <p class="section-text">
+        Saya adalah mahasiswa Teknik Komputer di Universitas 17 Agustus 1945
+        yang memiliki ketertarikan dalam bidang pengembangan web,
+        khususnya pada pembuatan website yang responsif, fungsional, dan
+        mudah digunakan.
+
+        Saya memiliki dasar pemahaman dalam HTML, CSS, JavaScript, PHP,
+        serta pengelolaan database MySQL, dan terus mengembangkan kemampuan
+        melalui berbagai proyek pribadi maupun pembelajaran mandiri.
+
+        Saya dikenal sebagai pribadi yang disiplin, teliti, dan cepat
+        beradaptasi dalam mempelajari teknologi baru. Selain memiliki
+        kemampuan analitis dan pemecahan masalah, saya juga mampu bekerja
+        secara individu maupun dalam tim dengan komunikasi yang baik.
+
+        Melalui portofolio ini, saya ingin menunjukkan proses pengembangan
+        kemampuan serta proyek-proyek yang telah saya kerjakan sebagai
+        langkah awal untuk berkembang menjadi Web Developer profesional.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title">Keahlian</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">PHP</div>
+        <div class="skill-card">MySQL</div>
+        <div class="skill-card">Laravel</div>
+        <div class="skill-card">Microsoft Office</div> 
+        <div class="skill-card">Looker Studio</div> 
+        <div class="skill-card">Figma</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Proyek</h2>
+      <div class="filter-buttons">
+       
+        <button 
+          type="button"
+          onclick="filterProject('all')">
+          All
+        </button>
+
+        <button 
+          type="button"
+          onclick="filterProject('web')">
+          Web
+        </button>
+
+        <button 
+          type="button"
+          onclick="filterProject('data')">
+          Data
+        </button>
+      </div>
+
+<div class="projects-grid">
+  <div class="project-card project web">
+
+    <h3>Website Portfolio</h3>
+    <p> Website portfolio pribadi untuk menampilkan profil,
+      keahlian, proyek, dan kontak secara responsif
+      menggunakan HTML, CSS, dan JavaScript. </p>
+
+    <a href="https://github.com/Hernitaa"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-project"> Lihat Project
+    </a>
+
+  </div>
+  <div class="project-card project web">
+    <h3>Sistem Koperasi Sederhana</h3>
+    <p> Aplikasi koperasi berbasis web dengan fitur pengelolaan data,
+      transaksi sederhana, dan database menggunakan PHP dan MySQL. </p>
+    <a href="https://github.com/Hernitaa/Koperasi-Sederhana"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-project"> Lihat GitHub </a>
+  </div>
+
+  <div class="project-card project data">
+    <h3>Dashboard Analitik Data</h3>
+    <p> Dashboard visualisasi data menggunakan Looker Studio
+      untuk menyajikan informasi secara interaktif dan mudah dipahami.</p>
+    <a href="https://datastudio.google.com/s/rbzD256JZFs"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-project"> Lihat Dashboard</a>
+  </div>
+
+<div class="project-card project web"> 
+  <h3>Sistem Perpustakaan Sederhana</h3>
+   <p> Aplikasi perpustakaan berbasis web dengan fitur pengelolaan data buku,
+     anggota, dan proses CRUD menggunakan database. </p>
+      <a href="https://github.com/Hernitaa/Perpustakaan-sederhana" 
+      target="_blank" 
+      rel="noopener noreferrer" 
+      class="btn-project"> GitHub </a> 
+    </div>
+
+</div>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title">Kontak</h2>
+      <p class="section-text">
+        Silakan hubungi saya melalui formulir di bawah ini
+        atau melalui sosial media yang tersedia. </p>
+
+      <div class="contact-wrapper">
+        <form class="contact-form" id="contactForm">
+          <p id="successMessage" class="success-message">
+            Pesan berhasil dikirim! </p>
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Nama Lengkap"
+            required>
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Email"
+            required >
+
+          <textarea
+            name="message"
+            rows="6"
+            placeholder="Pesan"
+            required>
+        </textarea>
+
+          <button type="submit" class="btn">
+            Kirim Pesan
+          </button>
+
+        </form>
+        <div class="contact-list">
+          <a 
+            class="contact-card"
+            href="mailto:hyhernita@gmail.com">
+            <span>Email</span>
+            <strong> hyhernita@gmail.com </strong>
+
+          </a>
+          <a
+            class="contact-card"
+            href="https://github.com/Hernitaa"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <span>GitHub</span>
+            <strong> Hernitaa </strong>
+          </a>
+          <a
+            class="contact-card"
+            href="https://www.linkedin.com/in/hernita-rahmawati-a92440266"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <strong> Hernita Rahmawati </strong>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="js/script.js"></script>
+</body>
+</html>
